@@ -3,6 +3,7 @@ dtu_courses.jsonl
 dtu_courses.warc
 keyboards.*
 data/*
+cache/*
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
